@@ -1,0 +1,11 @@
+name: lead_scoring
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - streamlit
+  - pip
+  - pip:
+      - biopython
